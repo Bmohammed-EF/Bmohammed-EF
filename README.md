@@ -13,13 +13,7 @@ I am an **Electronics Engineer** specializing in **Embedded Systems**, mainly wo
 - 👯 I welcome collaboration with other engineers on electronics projects
 - ⚡ Hobbies include drawing, music, and creative electronics projects
 
----
 
-## Contact Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bmohammed--EF-blue?logo=linkedin&style=for-the-badge)]([https://linkedin.com/](https://www.linkedin.com/in/mohammed-el-fateh-blizak-aa8a4a39b/))
-[![Twitter](https://img.shields.io/badge/Twitter-@Bmohammed--EF-1DA1F2?logo=twitter&style=for-the-badge)]([https://twitter.com/](https://x.com/BmohammedEF))
-
----
 
 ## Languages and Tools:
 <img align="left" alt="C" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
