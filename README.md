@@ -17,7 +17,7 @@ I am an **Electronics Engineer** specializing in **Embedded Systems**, mainly wo
 
 ## Contact Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bmohammed--EF-blue?logo=linkedin&style=for-the-badge)](https://linkedin.com/)
-[![Twitter](https://img.shields.io/badge/Twitter-@Bmohammed--EF-1DA1F2?logo=twitter&style=for-the-badge)](https://twitter.com/)
+[![Twitter](https://img.shields.io/badge/Twitter-@Bmohammed--EF-1DA1F2?logo=twitter&style=for-the-badge)]([https://twitter.com/](https://x.com/BmohammedEF))
 
 ---
 
